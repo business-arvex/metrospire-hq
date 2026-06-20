@@ -1,91 +1,34 @@
-﻿@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
-
-:root {
-  font-family: 'Inter', sans-serif;
-  color: #f8fafc;
-  background: #020617;
-}
-
-* {
-  box-sizing: border-box;
+﻿html,
+body,
+#root {
+  min-height: 100%;
+  margin: 0;
+  background: #081225;
 }
 
 body {
-  margin: 0;
-  min-width: 320px;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #fff;
+}
+
+.app-shell {
+  display: flex;
   min-height: 100vh;
-  background:
-    radial-gradient(circle at 15% 10%, rgba(77, 137, 255, 0.20), transparent 28rem),
-    radial-gradient(circle at 85% 0%, rgba(56, 189, 248, 0.14), transparent 30rem),
-    radial-gradient(circle at 70% 80%, rgba(30, 64, 175, 0.16), transparent 32rem),
-    linear-gradient(135deg, #020617 0%, #050816 45%, #020617 100%);
-  color: #f8fafc;
+  width: 100%;
   overflow-x: hidden;
+  background:
+    radial-gradient(circle at 78% 0%, rgba(77, 137, 255, 0.2), transparent 30%),
+    radial-gradient(circle at 18% 8%, rgba(52, 102, 210, 0.14), transparent 28%),
+    linear-gradient(135deg, #102247 0%, #0b1730 44%, #071024 100%);
 }
 
-body::before {
-  content: '';
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  background-image:
-    linear-gradient(rgba(77, 137, 255, 0.035) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(77, 137, 255, 0.035) 1px, transparent 1px);
-  background-size: 44px 44px;
-  mask-image: radial-gradient(circle at center, black, transparent 75%);
-}
-
-body::after {
-  content: '';
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  background: linear-gradient(120deg, transparent, rgba(77, 137, 255, 0.045), transparent);
-  animation: scan 9s linear infinite;
-}
-
-@keyframes scan {
-  0% { transform: translateX(-100%); }
-  100% { transform: translateX(100%); }
-}
-
-button,
-input,
-textarea,
-select {
-  font-family: inherit;
-}
-
-button {
-  transition: all 0.2s ease;
-}
-
-button:hover {
-  transform: translateY(-1px);
-}
-
-input,
-textarea,
-select {
-  outline: none;
-}
-
-input:focus,
-textarea:focus,
-select:focus {
-  border-color: #4D89FF !important;
-  box-shadow: 0 0 0 4px rgba(77, 137, 255, 0.14);
-}
-
-::-webkit-scrollbar {
-  width: 8px;
-}
-
-::-webkit-scrollbar-track {
-  background: #020617;
-}
-
-::-webkit-scrollbar-thumb {
-  background: rgba(77, 137, 255, 0.35);
-  border-radius: 999px;
+.app-main {
+  flex: 1;
+  min-width: 0;
+  min-height: 100vh;
+  overflow-y: auto;
+  padding: 2rem 2.25rem;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.045), transparent 22%),
+    radial-gradient(circle at 60% 0%, rgba(255, 255, 255, 0.05), transparent 28%);
 }

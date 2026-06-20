@@ -8,17 +8,10 @@ import './App.css'
 function App() {
   return (
     <Router>
-      <div style={{
-        display: 'flex',
-        minHeight: '100vh',
-        background: 'transparent'
-      }}>
+      <div className="app-shell">
         <Sidebar />
-        <main style={{
-          flex: 1,
-          padding: '2rem',
-          overflowY: 'auto'
-        }}>
+
+        <main className="app-main">
           <Routes>
             <Route path="/" element={<Dashboard />} />
             <Route path="/campaign/:id" element={<CampaignDetail />} />
