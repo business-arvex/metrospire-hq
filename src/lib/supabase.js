@@ -1,0 +1,2 @@
+﻿import { createClient } from '@supabase/supabase-js'
+export const supabase = createClient('https://laatxggyrrzqjeliielp.supabase.co', 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImxhYXR4Z2d5cnJ6cWplbGlpZWxwIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODE4OTAzMDAsImV4cCI6MjA5NzQ2NjMwMH0.esa6z2uKxXXCthBndpPxdv4Vkxbvo2QKmHE38MOxzCQ')
